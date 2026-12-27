@@ -1,0 +1,55 @@
+{
+  "status": "verified",
+  "count": 6,
+  "q_count": 12672,
+  "results": [
+    {
+      "id": "fcc008t0000",
+      "status": "verified",
+      "jacobi_max_error": 4.098943406916078e-13,
+      "q_count": 512,
+      "heat_at_004": 0.000380710753,
+      "change_from_smaller_mesh": null
+    },
+    {
+      "id": "fcc012t0000",
+      "status": "verified",
+      "jacobi_max_error": 4.134470543704083e-13,
+      "q_count": 1728,
+      "heat_at_004": 0.000565098967,
+      "change_from_smaller_mesh": 0.00018438821400000002
+    },
+    {
+      "id": "fcc016t0000",
+      "status": "verified",
+      "jacobi_max_error": 4.422295862838155e-13,
+      "q_count": 4096,
+      "heat_at_004": 0.000581629133,
+      "change_from_smaller_mesh": 1.653016599999994e-05
+    },
+    {
+      "id": "fcc008t0100",
+      "status": "verified",
+      "jacobi_max_error": 4.851770027403113e-13,
+      "q_count": 512,
+      "heat_at_004": 0.000120465771,
+      "change_from_smaller_mesh": null
+    },
+    {
+      "id": "fcc012t0100",
+      "status": "verified",
+      "jacobi_max_error": 4.756195437494171e-13,
+      "q_count": 1728,
+      "heat_at_004": 0.000280920019,
+      "change_from_smaller_mesh": 0.00016045424800000002
+    },
+    {
+      "id": "fcc016t0100",
+      "status": "verified",
+      "jacobi_max_error": 4.4497738826976274e-13,
+      "q_count": 4096,
+      "heat_at_004": 0.000331017867,
+      "change_from_smaller_mesh": 5.0097848000000005e-05
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+ "wall_seconds": 171.24,
+ "peak_rss_kib": 10496,
+ "python": "3.12.16",
+ "runtime": "Linux local CPU, one Python worker",
+ "q_count": 16777216
+}
